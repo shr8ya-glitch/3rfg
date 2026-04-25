@@ -1,24 +1,15 @@
-class flash:
-    def __init__(self,w,m):
-            self.w=w
+from abc import ABC,abstractmethod
+class Animal(ABC):
+    def move(self):
+        pass
+        class Human(Animal):
+            def move(self):
+                print("I can walk and run")
+class Dog(Animal):
+    def move(self):
+        print("I can bark")
+H=Human()
+H.move()
 
-            self.m=m
-
-def __str__(self):
-
-    return self.w +'('+self.m+')'
-
-f=[]
-
-print("Welcome")
-while(True):
-
-                w=input("Enter word:")
-
-m=input("Enter meaning:")
-
-f.append(flash(w,m))
-
-for i in f:
-
-        print('>',i) 
+D=Dog
+D.move()

@@ -1,19 +1,19 @@
-class A:
-    def __init__(self,a):
-        self.a=a
-    def __lt__(self,other):
+from abc import ABC,abstractmethod
 
-        if (self.a<other.a):
+class AbsClass(ABC):
+    def print(self,x):
+        print("PAssed value is:",x)
 
-            return "ob1 is less than ob2"
+        def task(self):
+            print("we are inside abstract class task")
 
-        else:
+        class test(AbsClass):
+            def task(self):
+                print("we are inside test class task")
 
-            return "ob2 is less than ob1"
-
-
-ob1=A(2)
-
-ob2=A(3)
-
-print(ob1<ob2)
+        testob=test()
+        testob=task()
+        testob.print()
+    
+  
+  

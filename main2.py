@@ -1,24 +1,11 @@
-class fruits:
-    def __init__(self,w,m):
-            self.w=w
+class India():
+    def capital(self):
+        print("capital of India is New Delhi")
+class UAE():
+    def capital(self):
+        print("capital of The UAE is Abu Dhabi")
 
-            self.m=m
-
-def __str__(self):
-
-    return self.w +'('+self.m+')'
-
-f=[]
-
-print("Welcome")
-while(True):
-
-                w=input("Enter word:")
-
-m=input("Enter meaning:")
-
-f.append(flash(w,m))
-
-for i in f:
-
-        print('>',i) 
+I=India()
+U=UAE()
+for c in(I,U):
+    c.capital
